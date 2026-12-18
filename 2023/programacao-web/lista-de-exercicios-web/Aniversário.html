@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniversário</title>
+</head>
+
+<body>
+    
+    <h1>ANIVERSÁRIO</h1>
+    <form id="formAniversario">
+        <label for="inputNumber">Insira o mês de aniversário:</label>
+        <input type="number" id="inputNumber" name="inputNumber" required><br><br>
+        <input type="button" value="PROCURE" onclick="monthNumber()">
+    </form>
+
+    <script>
+
+        function monthNumber() {
+
+        let inputNumber = document.getElementById("inputNumber").value;
+
+        if (isNaN(inputNumber)) {
+            alert("Por favor, insira um número válido!");
+            alert("Reiniciando o programa...")
+            return;
+        }
+
+            switch(inputNumber) {
+                case '1':
+                    alert("Janeiro");
+                    break;
+                case '2':
+                    alert("Fevereiro");
+                    break;
+                case '3':
+                    alert("Março");
+                    break;
+                case '4':
+                    alert("Abril");
+                    break;
+                case '5':
+                    alert("Maio");
+                    break;
+                case '6':
+                    alert("Junho");
+                    break;
+                case '7':
+                    alert("Julho");
+                    break;
+                case '8':
+                    alert("Agosto");
+                    break;
+                case '9':
+                    alert("Setembro");
+                    break;
+                case '10':
+                    alert("Outubro");
+                    break;
+                case '11':
+                    alert("Novembro");
+                    break;
+                case '12':
+                    alert("Dezembro");
+                    break;
+                default:
+                    alert("Mês inválido!\nDigite um valor válido.")
+
+            }
+
+    }
+    </script>
+    
+</body>
+</html>

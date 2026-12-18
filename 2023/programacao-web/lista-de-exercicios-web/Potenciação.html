@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potenciação</title>
+</head>
+<body>
+    <h1>POTÊNCIA</h1>
+    <form id="formPotenciacao">
+        <label for="baseNumber">Insira o número da base:</label>
+        <input type="number" id="baseNumber" name="baseNumber" required><br><br>
+        <input type="button" value="CALCULE" onclick="potNumber()">
+
+        <label for="inputNumber01">Insira o mês de aniversário:</label>
+        <input type="number" id="inputNumber01" name="inputNumber01" required><br><br>
+    </form>
+
+    <script>
+
+        function potNumber() {
+
+        let inputNumber = document.getElementById("inputNumber").value;
+
+        if (isNaN(inputNumber)) {
+            alert("Por favor, insira um número válido!");
+            alert("Reiniciando o programa...")
+            return;
+        }
+
+
+    }  
+    </script>
+
+</body>
+</html>

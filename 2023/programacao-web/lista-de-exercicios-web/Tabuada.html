@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+</head>
+
+<body>
+
+    <h1>TABUADA</h1>
+    <form id="prodForm">
+        <label for="input_number">Insira um valor:</label>
+        <input type="number" id="input_number" name="input_number" required><br><br>
+        <input type="button" value="CALCULE" onclick="prod_number()">
+    </form>
+
+    <script>
+
+        function prod_number() {
+
+        let input_number = document.getElementById("input_number").value;
+
+        if (isNaN(input_number)) {
+            alert("Por favor, insira um número válido!");
+            alert("Reiniciando o programa...")
+            return;
+        }
+
+        input_number = parseInt(input_number);
+
+        for (let i = 1; i <= 10; i++) {
+            let prod = input_number * i;
+            console.log(prod);
+            alert(i + " X " + input_number + " = " + prod);
+        }
+    }
+    </script>
+    
+</body>
+</html>
+

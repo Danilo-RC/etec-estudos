@@ -1,0 +1,31 @@
+# Configurações locais e credenciais
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.kdbx
+
+# Dependências e artefatos gerados
+node_modules/
+vendor/
+__pycache__/
+.venv/
+.gradle/
+.expo/
+bin/
+obj/
+build/
+dist/
+target/
+*.class
+*.pyc
+*.exe
+*.jar
+*.apk
+
+# Metadados da máquina
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
